@@ -1,0 +1,12 @@
+# Node.js
+node_modules/
+dist/
+.env
+npm-debug.log
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
